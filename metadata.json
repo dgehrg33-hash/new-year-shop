@@ -1,0 +1,6 @@
+{
+  "name": "QorBobo — Yangi Yil Do'koni",
+  "description": "O'zbekistonning premium Yangi Yil va Rojdestvo sovg'alari, archalari va bayram bezaklari onlayn do'koni — Archa O'yini va bonus tizimi bilan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
